@@ -1,0 +1,132 @@
+/*cabeçalho*/
+
+header img {
+    height: 80px;
+    margin-top: 10px;
+    width: 70px;
+}
+
+/*Conteudo principal*/
+main{
+min-height: 500px;
+}
+
+/*banner*/
+
+#section-banners .carousel-item img {
+    height: 500px;
+    object-fit: cover;
+    width: 100%;
+}
+
+#section-banners {
+    height: 500px;
+    overflow: hidden;
+}
+
+/*Produtos vendidos*/
+#section-produtos{
+    text-align: center;
+    padding-top: 60px;
+}
+
+#section-vendidos h2{
+
+    font-weight: bold;
+    padding: 20px;
+}
+
+#section-vendidos img{
+
+    height: 300px;
+    border-radius: 10px; 
+}
+
+#section-vendidos .card{
+
+    margin: 5px;
+    border: 10px solid #ccc;
+    border-radius: 12px;
+    height: 100%;
+
+}
+
+#section-vendidos .preco{
+
+    font-size: 18px;
+    color: red;
+    font-weight: bold;
+}
+#section-vendidos .card-img-top {
+  height: 300px; 
+  object-fit: cover; 
+  border-radius: 10px 10px 0 0; 
+}
+  
+
+/*Rodapé*/
+footer{
+    text-align: center;
+}
+footer p{
+    font-weight: bold;
+    margin: 10px 0;
+}
+/*Botão Voltar topo*/
+
+#voltar-topo{
+    position: fixed;
+    bottom: 80px;   /* aumento para ficar mais baixo; ajuste se quiser */
+    right: 40px;    /* afasta da borda direita */
+    opacity: 0;
+    pointer-events: none;
+    transition: opacity 0.3s ease, transform 0.3s ease;
+    transform: translateY(10px);
+    z-index: 9999;  /* garante que fique acima dos cards */
+}
+
+#voltar-topo.show{
+    opacity: 1;
+    pointer-events: auto;
+    transform: translateY(0);
+}
+/* página de login  */
+
+#section-login{
+    margin-top: 100px;
+
+}
+
+#section-login h1{
+    text-align: center;
+}
+
+#section-login form{
+    max-width: 400px;
+    margin: 0 auto;
+}
+
+#section-login input{
+    width: 100%;
+}
+
+#section-login label{
+    display: block;
+    text-align: center;
+}
+
+
+
+/* Formulário de cadastro*/
+
+#section-cadastro{
+    padding: 5px;
+    text-align: center;
+    background-color: #ffff;
+
+}
+
+#form-cadastrar{
+    padding: 50px;
+    display: none;
+}
